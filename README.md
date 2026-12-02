@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ethan!
 I am a CS student that enjoys coding.
-Currently in route to complete the AWS and Google Cybersecurity Certificates. 
+Currently pursing a path for System Engineering and working in Anduril Industries. 
 
 
 # 💻 Tech Stack:
