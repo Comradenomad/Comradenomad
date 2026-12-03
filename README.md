@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Ethan!
 I am a CS student that enjoys coding.
-Currently pursing a path for System Engineering and working in Anduril Industries. 
+Currently pursing a path for System Engineering and working in Anduril Industries in Costa Mesa.
 
 
 # 💻 Tech Stack:
